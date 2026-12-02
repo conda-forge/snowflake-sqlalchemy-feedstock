@@ -189,4 +189,5 @@ Feedstock Maintainers
 
 * [@xhochy](https://github.com/xhochy/)
 * [@xylar](https://github.com/xylar/)
+* [@ytausch](https://github.com/ytausch/)
 
